@@ -10,10 +10,14 @@ METABRIC (Molecular Taxonomy of Breast Cancer International Consortium) is a Can
 For this project, a dataset was extracted consisting of clinical, treatment, and molecular signature for 1980
 patients. The dataset contains information about:
 
-• Survival: months survival from diagnosis, overall survival, and cause of death (cancer or non-cancer).
+• Survival: months survival from diagnosis, overall survival, and cause of death (cancer or non-cancer)
+
 • Age at diagnoses and menopausal status.
+
 • Prognostic indicators at diagnosis (stage, tumor size, grade, cellularity, lymph node status).
+
 • Treatments pursued (chemotherapy, hormone therapy, breast surgery, radio therapy).
+
 • Molecular signature (estrogen, progesterone, and human epidermal growth factor receptor 2 (HER2)
 status).
 
